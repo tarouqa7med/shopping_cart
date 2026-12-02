@@ -14,6 +14,6 @@ body::-webkit-scrollbar {
 }
 body::-webkit-scrollbar-thumb {
         width: 12px;
-        background-color: #ff5355;
+        background: linear-gradient(120deg in oklch, #ff664f 0.0%, #ff5f51 11.1%, #ff5355 22.2%, #ff4859 33.3%, oklch(66.53% 0.2232 18.45) 44.4%, oklch(66.23% 0.2268 17.00) 55.6%, oklch(64.57% 0.2274 14.03) 66.7%, oklch(60.08% 0.2060 7.61) 77.8%, oklch(54.23% 0.1754 359.67) 88.9%, oklch(50.00% 0.1530 353.95) 100.0%);
         border-radius: 5px;
 }
