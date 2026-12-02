@@ -11,7 +11,7 @@
                 .item {
                         transition-duration: 200ms;
                         background-color: #ffecec;
-                        border-color: teal !important;
+                        border-color: rgba(164, 0, 0, 0.47) !important;
 
                         img {
                                 width: 200px;
@@ -25,7 +25,8 @@
                                 }
                         }
                         &:hover {
-                                box-shadow: 0 0 10px #004c4c80;
+                                box-shadow: 2px 3px 10px #ff000066;
+
                                 img {
                                         scale: 1.05;
                                 }
