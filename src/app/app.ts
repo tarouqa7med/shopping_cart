@@ -1,10 +1,6 @@
-import { Component, computed, signal, AfterViewInit } from '@angular/core';
-import { Inject, PLATFORM_ID } from '@angular/core';
-import { CommonModule, isPlatformBrowser } from '@angular/common';
-import { Navbar } from './navbar/navbar';
-import { LoadingPage } from './loadingPage/loadingPage';
-
-declare const WOW: any;
+import { Component, computed, signal } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Navbar } from './Components/navbar/navbar';
 
 type Product = {
         id: number,
@@ -14,26 +10,12 @@ type Product = {
         img: string
 }
 @Component({
-        imports: [Navbar, CommonModule, LoadingPage],
+        imports: [Navbar, CommonModule],
         selector: 'app-root',
         styleUrl: './app.scss',
         templateUrl: './app.html',
 })
-export class App implements AfterViewInit { 
-
-        constructor(@Inject(PLATFORM_ID) private platformId: Object) { }
-
-        ngAfterViewInit(): void {
-                if (isPlatformBrowser(this.platformId)) {
-                        new WOW({
-                                boxClass: 'wow',
-                                animateClass: 'animate__animated',
-                                offset: 0,
-                                mobile: true,
-                                live: true
-                        }).init();
-                }
-        }
+export class App { 
 
         products = signal<Product[]>([
                 {
